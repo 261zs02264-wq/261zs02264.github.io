@@ -22,6 +22,22 @@ body {
 }
 
 /* --------------------
+      プロフィール画像
+-------------------- */
+
+.profile-img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--theme-color);
+  margin: 16px 0;
+}
+
+/* --------------------
         見出し
 -------------------- */
 
