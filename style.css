@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   padding: 20px;
@@ -52,7 +56,7 @@ main {
 }
 
 .mikoto-panel {
-  border-color: #c084fc;
+  border-color: #760f10;
 }
 
 h2 {
@@ -64,8 +68,8 @@ h2 {
 }
 
 .mikoto-panel h2 {
-  color: #6b21a8;
-  border-bottom-color: #e9d5ff;
+  color: #760f10;
+  border-bottom-color: #f3d1d1;
 }
 
 .cv-label {
@@ -84,8 +88,8 @@ h2 {
 }
 
 .mikoto-panel .nichika-comment {
-  background-color: #faf5ff;
-  border-left-color: #c084fc;
+  background-color: #fdf6f6;
+  border-left-color: #760f10;
 }
 
 .member-section {
@@ -97,7 +101,7 @@ h2 {
 }
 
 .left-col {
-  flex: 1 1 460px;
+  flex: 1 1 400px;
 }
 
 .right-col {
@@ -110,11 +114,10 @@ h2 {
   border: 2px solid #2ec4b6;
   border-radius: 12px;
   padding: 16px;
-  margin: 0 auto;
 }
 
 .mikoto-box {
-  border-color: #c084fc;
+  border-color: #760f10;
 }
 
 .vertical-copy {
@@ -129,7 +132,7 @@ h2 {
 }
 
 .mikoto-copy {
-  color: #6b21a8;
+  color: #760f10;
 }
 
 .stand-img {
