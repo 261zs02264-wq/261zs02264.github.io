@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   padding: 20px;
@@ -68,13 +72,6 @@ h2 {
   border-bottom-color: #f3d1d1;
 }
 
-.cv-label {
-  margin: 0 0 4px 0;
-  font-size: 13px;
-  font-weight: bold;
-  color: #555555;
-}
-
 .nichika-comment {
   background-color: #f4fdfa;
   border-left: 4px solid #2ec4b6;
@@ -105,7 +102,6 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
   background-color: #ffffff;
   border: 2px solid #2ec4b6;
   border-radius: 12px;
@@ -116,24 +112,9 @@ h2 {
   border-color: #760f10;
 }
 
-.vertical-copy {
-  writing-mode: vertical-rl;
-  margin: 0;
-  font-weight: bold;
-  font-size: 15px;
-}
-
-.nichika-copy {
-  color: #d63384;
-}
-
-.mikoto-copy {
-  color: #760f10;
-}
-
 .stand-img {
   display: block;
-  width: 210px;
+  width: 220px;
   height: auto;
 }
 
